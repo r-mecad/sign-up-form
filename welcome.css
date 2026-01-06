@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+a{
+    color:aqua;
+}
+a:visited{
+    color:aquamarine
+}
+
+.container{
+    display: flex;
+}
+
+.logo{
+    height: 100vh;                      
+    width: 42vw;    
+    min-width: 320px;                  
+    background-image: url("pictures/casey-horner-RmoWqDCqN2E-unsplash.jpg");
+    background-repeat: no-repeat;         
+    background-size: 100% 100%;         
+    background-position: center;  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+/* logo and odin title */
+.odin{
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:25vh;  
+}
+#odintext{
+    height: 100%;
+    font-size: clamp(50px,12vh,100px);
+}
+#odinlogo{
+    height: clamp(50px,12vh,100px);
+}
+/* logo part ends */
+#credit{
+    color: white; 
+    text-align: center;
+}
+/* left side ends */
+.welcome{
+    height: 100vh;     
+    width: 100%;
+    background-image: url("pictures/sotiris-savvides-BZx3Zk2k2Mc-unsplash.jpg");
+    background-repeat: no-repeat;         
+    background-size: 100% 100%;         
+    background-position: center;  
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#greet{
+    align-self: center;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    font-size: clamp(32px,30vw,60px);
+    text-align: center;
+    margin: 25vh;
+    width: 100%;
+}

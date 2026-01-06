@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <div class="odin">
+                <img src="pictures/odin-lined.png" alt="ODIN LOGO" id="odinlogo">
+                <p id="odintext">ODIN</p>
+            </div>
+
+            <footer id="credit">Photo by 
+                <a href="https://unsplash.com/@garyscott_">Gary Scott</a> 
+                on <a href="https://unsplash.com/">Unsplash</a>
+            </footer>
+        </div>
+
+        <div class="form">
+            <div class="message">
+                <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</p><p>Sign up now to get started.</p>
+                <p id="doit">You know what to do.</p>
+            </div>
+
+            <form id="myform">
+                <h2 id="formhead">Let's do this!</h2>
+                <fieldset class="name">
+                    <div class="userinput" id="left">
+                        <label for="firstname">FIRST NAME</label>
+                        <input type="text" id="firstname" name="firstname">
+                    </div>
+                    <div class="userinput" id="right">
+                        <label for="lastname">LAST NAME</label>
+                        <input type="text" id="lastname" name="lastname" >
+                    </div>
+                </fieldset>
+
+                <fieldset class="contact">
+                    <div class="userinput" id="left">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="userinput" id="right">
+                        <label for="phone">PHONE NUMBER</label>
+                        <input type="number" id="phone" name="phone" length="10">
+                    </div>
+                </fieldset>
+                
+                <fieldset class="password">
+                    <div class="userinput" id="left">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" minlength="8" required>
+                    </div>
+                    <div class="userinput" id="right" >
+                        <label for="confirmpw">CONFIRM PASSWORD</label>
+                        <input type="password" id="confirmpw" name="confirmpw" minlength="8" required>
+                    </div>
+                </fieldset>
+
+                <div class="submit">
+                        <div class="userinput">
+                            <button type="submit" id="create">Create Account</button>
+                            <p>Already have an account? <a id="login" href="welcome.html">Log in</a></p>
+                        </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="validate.js"></script>
+</body>
+</html>
